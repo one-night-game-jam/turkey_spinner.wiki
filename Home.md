@@ -1,1 +1,4 @@
-Welcome to the turkey_spinner wiki!
+# 回転七面鳥
+
+# The Turkey Spinner
+
