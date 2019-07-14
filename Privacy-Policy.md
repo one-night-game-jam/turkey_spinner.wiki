@@ -1,4 +1,4 @@
-# "The Turkey Spinner" Privacy Policy
+# "Turkey Spinner" Privacy Policy
 
 We don't store your data.
 
